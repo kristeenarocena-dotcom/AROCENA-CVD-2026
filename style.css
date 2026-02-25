@@ -251,19 +251,22 @@ img {
 .banner__text p{
     margin: 3rem 0;
 }
-@media screen and (max-width: 520px){
+@media screen and (max-width: 520px) {
     .banner__wrapper{
-        grid-template-columns: 1fr;
+        display: unset;
     }
     .banner__text h1{
-        font-size: 48px;
+        font-size: 40px;
         max-width: unset;
         line-height: 5rem;
+        margin-top: 20rem;
+        text-align: center;
+        margin-left: 0px;
+
     }
-    .banner__img{
-        width: 20rem;
-    }
-}
+}   
+    
+
 
 
 
@@ -296,7 +299,7 @@ img {
 }
 @media screen and (max-width: 520px){
     .skills__wrapper{
-        flex-wrap: wrap;  
+        flex: wrap;
     }
 }
 
@@ -383,13 +386,14 @@ img {
     font-size: 36px;
     font-weight: 600;
 }
-.cta__info p{
-    margin-bottom: 2rem;
+.cta__info{
+    font-size: 24px;
+    margin-bottom: 1rem;
 }
 @media screen and (max-width: 520px){
     .cta__info h3{
-    font-size: 24px;
-    margin-bottom: 1rem;
+        font-size: 24px;
+        margin-bottom: 1rem;
     }
 }
 
@@ -398,11 +402,14 @@ img {
     padding: 2rem;
     background-color: var(--clr-dark);
     color: var(--clr-light)
+    
+    
 }
 .footer__wrapper{
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    
 }
 .footer__social{ /*ARRANGING THE ICONS IN ROW*/
     display: flex;
@@ -422,7 +429,6 @@ img {
         justify-content: center;
         gap: 1rem;
     }
-    
 }
 
 /*--------------------------------------------------------SECTION ABOUT | BANNER SEC. ---------------------------------------------------------*/
@@ -435,6 +441,13 @@ img {
     grid-template-columns: 1fr 1fr; 
     align-items: center;
     gap: 5rem;
+}
+.button{
+    text-align: center;
+}
+.button a{
+    color:var(--clr-primary);
+    font-size: 40px;
 }
 .aboutme__text{
     text-align: justify;
@@ -468,7 +481,11 @@ img {
     transition: all 0.5s ease-in-out;
 }
 @media screen and (max-width: 520px){
+    .about__me{
+        padding: unset;
+    }
     .aboutme__wrapper{
+        display: unset;
         grid-template-columns: 1fr;
     }
     .aboutme__text{
@@ -488,6 +505,23 @@ img {
         padding: unset;
         justify-content: center;
     }
+    .services__text p:nth-child(4){
+        text-align: center; 
+    }
+    .services__text h5{
+        text-align: center;
+    }
+     .services__text h6{
+        text-align: center;
+    }
+    .services__img{
+        justify-content: center;
+        padding: 3rem;
+    }
+    
+    
+}
+
 }
 /*--------------------------------------------------------ABOUT | RECENT PROJECTS------------------------------------------------------------------*/
 .project{
@@ -631,6 +665,29 @@ img {
 .services__wrapper:last-child {
   min-height: 90vh;
 }
+@media screen and (max-width: 520px) {
+    .services{
+        padding: unset;
+    }
+    .services__wrapper .container {
+    display: unset;
+    }
+    .services__wrapper:first-child {
+    min-height: 190vh;
+    }
+    .services__text h2{
+        font-size: 40px;
+        text-align: center;
+    }
+    .services__text p{
+        margin: 3rem;
+    }
+
+    
+
+
+
+}
 
 /*-------------------------------------------------------------------UPDATES-----------------------------------------------------------*/
 
@@ -739,6 +796,9 @@ img {
     object-fit: cover;
     border-radius: 4px;
 }
+
+
+
 .recent small {
     color: var(--clr-dark);
 }
@@ -772,7 +832,94 @@ img {
 .title{
     margin-bottom: 70px;
 }
+@media screen and (max-width: 520px){
+    .update__wrapper{
+        display: unset;
+    }
+}
 
+/*-----------------------------------------------------------------CONTACTS---------------------------------------------------------------------------------*/
+.contacts{
+    padding-top: 5rem;
+    padding-bottom: 15rem;
+    background-color: var(--clr-dark);
+}
+.contacts__wrapper{
+    display: flex;
+    column-gap: 5rem;
+}
+.contacts__left h2{
+    font-size: 50px;
+    font-weight: 700;
+    color: var(--clr-primary);
+    margin-bottom: 5rem;
+}
+.contacts__left p{
+    margin-right: 1rem;
+    text-align: justify;
+    line-height: 3rem;
+    margin-bottom: 3rem;
+    margin-top: 5rem;
+}
+.contact__info{
+    color: var(--clr-light);
+    line-height: 5rem;
+}
+.contact__info i{
+    color: var(--clr-primary);
+    margin-right: 3rem;
+}
+
+.contacts__left p{
+    color: var(--clr-light);
+}
+.contact__social{
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+    padding: 5rem 0;
+}
+.contact__social li a{ /*CHANGING COLOR OF ICONS*/
+    color: var(--clr-primary);
+    font-size: 30px;
+}
+.contact__social li a:hover{
+    color: var(--clr-dark);
+    transition: all 0.5s ease-in-out;
+}
+.contact__form{
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.contact__form input, .contact__form area{
+    background: var(--clr-light);
+    border: none;
+    padding: 20px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    outline: none;
+    width: 550px;
+}
+.contact__form textarea{
+    height: 130px;
+    resize: none; 
+    font-size: 14px;
+    outline: none;
+    padding: 20px;
+    letter-spacing: 1px;
+}
+.contacts__right{
+    padding-top: 10rem;
+}
+.btn.bg--primary{
+    margin-top: 5rem;
+}
+.contact__button{
+    text-align: right;
+}
 
 /*----------------------------------------------------------------------------ASSETS----------------------------------------------------------------*/
 
